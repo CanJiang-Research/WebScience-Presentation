@@ -23,6 +23,6 @@ This repository contains Group 14's Web Science literature report and supporting
 
 ## Versions | 版本约定
 
-The deliverables directory holds the current supplied PPTX and PDF. Earlier, distinct versions are preserved in the archive: `16-slide` was previously at the repository root; `PPT-version` was in `PPT/`; `SEU-v2` and `SEU-academic` were in `成品/`. These are historical materials, not the current deliverables. Git history preserves their original paths.
+The deliverables directory holds the current supplied PPTX and PDF. Earlier, distinct versions are preserved in the archive: `Previous-Deliverable` is the preceding published pair; `16-slide` was previously at the repository root; `PPT-version` was in `PPT/`; `SEU-v2` and `SEU-academic` were in `成品/`. These are historical materials, not the current deliverables. Git history preserves their original paths.
 
 最新文件放在 deliverables；此前不同版本保存在 archive，文件名标明原位置或版本。模板、讲稿和其他研究材料予以保留，原路径可在 Git 历史中查阅。
